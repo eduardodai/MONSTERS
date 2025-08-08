@@ -1,0 +1,36 @@
+{
+  "intro": "Eres aprendiz de Guardián en Emerald Isles. MineralCorp busca el Cristal del Equilibrio del volcán Ígneo. Si lo extraen, despertará a Oblivion. Gana los cuatro emblemas de las islas y enfréntate al Director Voss de MineralCorp.",
+  "zones": [
+    {
+      "id": "forest",
+      "name": "Bosque Selvaluz",
+      "desc": "Verde y húmedo. Hogar de criaturas NATURA.",
+      "gym": "Líder Liana (NATURA)"
+    },
+    {
+      "id": "shore",
+      "name": "Costa Brillamar",
+      "desc": "Playas, arrecifes y viento salado.",
+      "gym": "Líder Brine (AQUA)"
+    },
+    {
+      "id": "cave",
+      "name": "Cueva Truenoz",
+      "desc": "Minerales que zumban con electricidad.",
+      "gym": "Líder Volt (VOLTA)"
+    },
+    {
+      "id": "volcano",
+      "name": "Volcán Ígneo",
+      "desc": "Ríos de lava y cielos rojos.",
+      "gym": "Líder Pyra (ASCUA)"
+    },
+    {
+      "id": "city",
+      "name": "Ciudad Central",
+      "desc": "Mercado, centro de curación y rumores.",
+      "gym": null
+    }
+  ],
+  "boss": "Director Voss (MineralCorp) — detén la extracción del Cristal del Equilibrio."
+}

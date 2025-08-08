@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"/>
+<title>Monster Quest v1.0</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="hud">
+    <div class="hud-left">
+      <span class="brand">Monster Quest 🌿 v1.0</span>
+      <span id="badges">Emblemas: 0/4</span>
+    </div>
+    <div class="hud-right">
+      <span id="coins">💰 0</span>
+      <span id="save">💾</span>
+    </div>
+  </div>
+
+  <div id="gamewrap">
+    <canvas id="view" width="480" height="320"></canvas>
+    <div id="dialog" class="hidden"></div>
+  </div>
+
+  <div id="controls">
+    <button class="btn" id="up">▲</button>
+    <div class="row">
+      <button class="btn" id="left">◀</button>
+      <button class="btn" id="act">◎</button>
+      <button class="btn" id="right">▶</button>
+    </div>
+    <button class="btn" id="down">▼</button>
+  </div>
+
+  <div id="battle" class="hidden">
+    <div class="btop">
+      <div class="card foe"><div class="nm" id="foeN"></div><div class="hpbar"><div class="hp" id="foeHP"></div></div></div>
+      <div class="card ally"><div class="nm" id="allyN"></div><div class="hpbar"><div class="hp" id="allyHP"></div></div></div>
+    </div>
+    <div class="bsprites">
+      <div class="spr foe" id="foeS"></div>
+      <div class="spr ally" id="allyS"></div>
+    </div>
+    <div id="blog">¡Un monstruo salvaje apareció!</div>
+    <div id="bmenu">
+      <div class="moves">
+        <button class="mv" id="m0"></button>
+        <button class="mv" id="m1"></button>
+        <button class="mv" id="m2"></button>
+        <button class="mv" id="m3"></button>
+      </div>
+      <div class="row">
+        <button class="btn action" id="cap">Capsula</button>
+        <button class="btn action" id="heal">Poción</button>
+        <button class="btn action" id="run">Huir</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
