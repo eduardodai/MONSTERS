@@ -1,0 +1,736 @@
+[
+  {
+    "id": "sproutle",
+    "name": "Sproutle",
+    "type": "NATURA",
+    "color": "#57cc6d",
+    "biome": [
+      "forest"
+    ],
+    "moves": [
+      "tackle",
+      "leafgust"
+    ]
+  },
+  {
+    "id": "blazkit",
+    "name": "Blazkit",
+    "type": "ASCUA",
+    "color": "#ff7a59",
+    "biome": [
+      "volcano"
+    ],
+    "moves": [
+      "tackle",
+      "ember"
+    ]
+  },
+  {
+    "id": "aquib",
+    "name": "Aquib",
+    "type": "AQUA",
+    "color": "#5cbcff",
+    "biome": [
+      "shore"
+    ],
+    "moves": [
+      "tackle",
+      "splash"
+    ]
+  },
+  {
+    "id": "voltini",
+    "name": "Voltini",
+    "type": "VOLTA",
+    "color": "#ffd34d",
+    "biome": [
+      "cave"
+    ],
+    "moves": [
+      "tackle",
+      "zap"
+    ]
+  },
+  {
+    "id": "thornox",
+    "name": "Thornox",
+    "type": "NATURA",
+    "color": "#57cc6d",
+    "biome": [
+      "forest"
+    ],
+    "moves": [
+      "tackle",
+      "leafgust"
+    ]
+  },
+  {
+    "id": "flarune",
+    "name": "Flarune",
+    "type": "ASCUA",
+    "color": "#ff7a59",
+    "biome": [
+      "volcano"
+    ],
+    "moves": [
+      "tackle",
+      "ember"
+    ]
+  },
+  {
+    "id": "leafish",
+    "name": "Leafish",
+    "type": "AQUA",
+    "color": "#5cbcff",
+    "biome": [
+      "shore"
+    ],
+    "moves": [
+      "tackle",
+      "splash"
+    ]
+  },
+  {
+    "id": "coralyn",
+    "name": "Coralyn",
+    "type": "VOLTA",
+    "color": "#ffd34d",
+    "biome": [
+      "cave"
+    ],
+    "moves": [
+      "tackle",
+      "zap"
+    ]
+  },
+  {
+    "id": "magmara",
+    "name": "Magmara",
+    "type": "NATURA",
+    "color": "#57cc6d",
+    "biome": [
+      "forest"
+    ],
+    "moves": [
+      "tackle",
+      "leafgust"
+    ]
+  },
+  {
+    "id": "volcrun",
+    "name": "Volcrun",
+    "type": "ASCUA",
+    "color": "#ff7a59",
+    "biome": [
+      "volcano"
+    ],
+    "moves": [
+      "tackle",
+      "ember"
+    ]
+  },
+  {
+    "id": "pyrox",
+    "name": "Pyrox",
+    "type": "AQUA",
+    "color": "#5cbcff",
+    "biome": [
+      "shore"
+    ],
+    "moves": [
+      "tackle",
+      "splash"
+    ]
+  },
+  {
+    "id": "shockbat",
+    "name": "Shockbat",
+    "type": "VOLTA",
+    "color": "#ffd34d",
+    "biome": [
+      "cave"
+    ],
+    "moves": [
+      "tackle",
+      "zap"
+    ]
+  },
+  {
+    "id": "lumini",
+    "name": "Lumini",
+    "type": "NATURA",
+    "color": "#57cc6d",
+    "biome": [
+      "forest"
+    ],
+    "moves": [
+      "tackle",
+      "leafgust"
+    ]
+  },
+  {
+    "id": "thunderpaw",
+    "name": "Thunderpaw",
+    "type": "ASCUA",
+    "color": "#ff7a59",
+    "biome": [
+      "volcano"
+    ],
+    "moves": [
+      "tackle",
+      "ember"
+    ]
+  },
+  {
+    "id": "glimshade",
+    "name": "Glimshade",
+    "type": "AQUA",
+    "color": "#5cbcff",
+    "biome": [
+      "shore"
+    ],
+    "moves": [
+      "tackle",
+      "splash"
+    ],
+    "rare": true
+  },
+  {
+    "id": "frostuff",
+    "name": "Frostuff",
+    "type": "VOLTA",
+    "color": "#ffd34d",
+    "biome": [
+      "cave"
+    ],
+    "moves": [
+      "tackle",
+      "zap"
+    ]
+  },
+  {
+    "id": "dracvine",
+    "name": "Dracvine",
+    "type": "NATURA",
+    "color": "#57cc6d",
+    "biome": [
+      "forest"
+    ],
+    "moves": [
+      "tackle",
+      "leafgust"
+    ]
+  },
+  {
+    "id": "aerolis",
+    "name": "Aerolis",
+    "type": "ASCUA",
+    "color": "#ff7a59",
+    "biome": [
+      "volcano"
+    ],
+    "moves": [
+      "tackle",
+      "ember"
+    ]
+  },
+  {
+    "id": "mycomyst",
+    "name": "Mycomyst",
+    "type": "AQUA",
+    "color": "#5cbcff",
+    "biome": [
+      "shore"
+    ],
+    "moves": [
+      "tackle",
+      "splash"
+    ]
+  },
+  {
+    "id": "sandulor",
+    "name": "Sandulor",
+    "type": "VOLTA",
+    "color": "#ffd34d",
+    "biome": [
+      "cave"
+    ],
+    "moves": [
+      "tackle",
+      "zap"
+    ]
+  },
+  {
+    "id": "ferradon",
+    "name": "Ferradon",
+    "type": "NATURA",
+    "color": "#57cc6d",
+    "biome": [
+      "forest"
+    ],
+    "moves": [
+      "tackle",
+      "leafgust"
+    ],
+    "rare": true
+  },
+  {
+    "id": "barkhorn",
+    "name": "Barkhorn",
+    "type": "ASCUA",
+    "color": "#ff7a59",
+    "biome": [
+      "volcano"
+    ],
+    "moves": [
+      "tackle",
+      "ember"
+    ]
+  },
+  {
+    "id": "seapup",
+    "name": "Seapup",
+    "type": "AQUA",
+    "color": "#5cbcff",
+    "biome": [
+      "shore"
+    ],
+    "moves": [
+      "tackle",
+      "splash"
+    ]
+  },
+  {
+    "id": "stinglow",
+    "name": "Stinglow",
+    "type": "VOLTA",
+    "color": "#ffd34d",
+    "biome": [
+      "cave"
+    ],
+    "moves": [
+      "tackle",
+      "zap"
+    ]
+  },
+  {
+    "id": "pebblue",
+    "name": "Pebblue",
+    "type": "NATURA",
+    "color": "#57cc6d",
+    "biome": [
+      "forest"
+    ],
+    "moves": [
+      "tackle",
+      "leafgust"
+    ]
+  },
+  {
+    "id": "smoldern",
+    "name": "Smoldern",
+    "type": "ASCUA",
+    "color": "#ff7a59",
+    "biome": [
+      "volcano"
+    ],
+    "moves": [
+      "tackle",
+      "ember"
+    ]
+  },
+  {
+    "id": "breezle",
+    "name": "Breezle",
+    "type": "AQUA",
+    "color": "#5cbcff",
+    "biome": [
+      "shore"
+    ],
+    "moves": [
+      "tackle",
+      "splash"
+    ]
+  },
+  {
+    "id": "torrentail",
+    "name": "Torrentail",
+    "type": "VOLTA",
+    "color": "#ffd34d",
+    "biome": [
+      "cave"
+    ],
+    "moves": [
+      "tackle",
+      "zap"
+    ]
+  },
+  {
+    "id": "sparkip",
+    "name": "Sparkip",
+    "type": "NATURA",
+    "color": "#57cc6d",
+    "biome": [
+      "forest"
+    ],
+    "moves": [
+      "tackle",
+      "leafgust"
+    ]
+  },
+  {
+    "id": "groveon",
+    "name": "Groveon",
+    "type": "ASCUA",
+    "color": "#ff7a59",
+    "biome": [
+      "volcano"
+    ],
+    "moves": [
+      "tackle",
+      "ember"
+    ]
+  },
+  {
+    "id": "embergon",
+    "name": "Embergon",
+    "type": "AQUA",
+    "color": "#5cbcff",
+    "biome": [
+      "shore"
+    ],
+    "moves": [
+      "tackle",
+      "splash"
+    ]
+  },
+  {
+    "id": "cavernyx",
+    "name": "Cavernyx",
+    "type": "VOLTA",
+    "color": "#ffd34d",
+    "biome": [
+      "cave"
+    ],
+    "moves": [
+      "tackle",
+      "zap"
+    ]
+  },
+  {
+    "id": "reeflet",
+    "name": "Reeflet",
+    "type": "NATURA",
+    "color": "#57cc6d",
+    "biome": [
+      "forest"
+    ],
+    "moves": [
+      "tackle",
+      "leafgust"
+    ]
+  },
+  {
+    "id": "cinderpaw",
+    "name": "Cinderpaw",
+    "type": "ASCUA",
+    "color": "#ff7a59",
+    "biome": [
+      "volcano"
+    ],
+    "moves": [
+      "tackle",
+      "ember"
+    ]
+  },
+  {
+    "id": "mistmere",
+    "name": "Mistmere",
+    "type": "AQUA",
+    "color": "#5cbcff",
+    "biome": [
+      "shore"
+    ],
+    "moves": [
+      "tackle",
+      "splash"
+    ]
+  },
+  {
+    "id": "zephrox",
+    "name": "Zephrox",
+    "type": "VOLTA",
+    "color": "#ffd34d",
+    "biome": [
+      "cave"
+    ],
+    "moves": [
+      "tackle",
+      "zap"
+    ]
+  },
+  {
+    "id": "tidelit",
+    "name": "Tidelit",
+    "type": "NATURA",
+    "color": "#57cc6d",
+    "biome": [
+      "forest"
+    ],
+    "moves": [
+      "tackle",
+      "leafgust"
+    ]
+  },
+  {
+    "id": "quartzle",
+    "name": "Quartzle",
+    "type": "ASCUA",
+    "color": "#ff7a59",
+    "biome": [
+      "volcano"
+    ],
+    "moves": [
+      "tackle",
+      "ember"
+    ],
+    "rare": true
+  },
+  {
+    "id": "bramblet",
+    "name": "Bramblet",
+    "type": "AQUA",
+    "color": "#5cbcff",
+    "biome": [
+      "shore"
+    ],
+    "moves": [
+      "tackle",
+      "splash"
+    ]
+  },
+  {
+    "id": "infernib",
+    "name": "Infernib",
+    "type": "VOLTA",
+    "color": "#ffd34d",
+    "biome": [
+      "cave"
+    ],
+    "moves": [
+      "tackle",
+      "zap"
+    ]
+  },
+  {
+    "id": "gullash",
+    "name": "Gullash",
+    "type": "NATURA",
+    "color": "#57cc6d",
+    "biome": [
+      "forest"
+    ],
+    "moves": [
+      "tackle",
+      "leafgust"
+    ]
+  },
+  {
+    "id": "dusklit",
+    "name": "Dusklit",
+    "type": "ASCUA",
+    "color": "#ff7a59",
+    "biome": [
+      "volcano"
+    ],
+    "moves": [
+      "tackle",
+      "ember"
+    ]
+  },
+  {
+    "id": "shivera",
+    "name": "Shivera",
+    "type": "AQUA",
+    "color": "#5cbcff",
+    "biome": [
+      "shore"
+    ],
+    "moves": [
+      "tackle",
+      "splash"
+    ]
+  },
+  {
+    "id": "ampfin",
+    "name": "Ampfin",
+    "type": "VOLTA",
+    "color": "#ffd34d",
+    "biome": [
+      "cave"
+    ],
+    "moves": [
+      "tackle",
+      "zap"
+    ]
+  },
+  {
+    "id": "mirelin",
+    "name": "Mirelin",
+    "type": "NATURA",
+    "color": "#57cc6d",
+    "biome": [
+      "forest"
+    ],
+    "moves": [
+      "tackle",
+      "leafgust"
+    ]
+  },
+  {
+    "id": "searbor",
+    "name": "Searbor",
+    "type": "ASCUA",
+    "color": "#ff7a59",
+    "biome": [
+      "volcano"
+    ],
+    "moves": [
+      "tackle",
+      "ember"
+    ]
+  },
+  {
+    "id": "mossodon",
+    "name": "Mossodon",
+    "type": "AQUA",
+    "color": "#5cbcff",
+    "biome": [
+      "shore"
+    ],
+    "moves": [
+      "tackle",
+      "splash"
+    ]
+  },
+  {
+    "id": "flarelith",
+    "name": "Flarelith",
+    "type": "VOLTA",
+    "color": "#ffd34d",
+    "biome": [
+      "cave"
+    ],
+    "moves": [
+      "tackle",
+      "zap"
+    ]
+  },
+  {
+    "id": "glaciern",
+    "name": "Glaciern",
+    "type": "NATURA",
+    "color": "#57cc6d",
+    "biome": [
+      "forest"
+    ],
+    "moves": [
+      "tackle",
+      "leafgust"
+    ],
+    "rare": true
+  },
+  {
+    "id": "voltusk",
+    "name": "Voltusk",
+    "type": "ASCUA",
+    "color": "#ff7a59",
+    "biome": [
+      "volcano"
+    ],
+    "moves": [
+      "tackle",
+      "ember"
+    ]
+  },
+  {
+    "id": "vapling",
+    "name": "Vapling",
+    "type": "AQUA",
+    "color": "#5cbcff",
+    "biome": [
+      "shore"
+    ],
+    "moves": [
+      "tackle",
+      "splash"
+    ]
+  },
+  {
+    "id": "pyrlune",
+    "name": "Pyrlune",
+    "type": "VOLTA",
+    "color": "#ffd34d",
+    "biome": [
+      "cave"
+    ],
+    "moves": [
+      "tackle",
+      "zap"
+    ]
+  },
+  {
+    "id": "thalorin",
+    "name": "Thalorin",
+    "type": "NATURA",
+    "color": "#57cc6d",
+    "biome": [
+      "forest"
+    ],
+    "moves": [
+      "tackle",
+      "leafgust"
+    ]
+  },
+  {
+    "id": "stormel",
+    "name": "Stormel",
+    "type": "ASCUA",
+    "color": "#ff7a59",
+    "biome": [
+      "volcano"
+    ],
+    "moves": [
+      "tackle",
+      "ember"
+    ],
+    "rare": true
+  },
+  {
+    "id": "verdrix",
+    "name": "Verdrix",
+    "type": "AQUA",
+    "color": "#5cbcff",
+    "biome": [
+      "shore"
+    ],
+    "moves": [
+      "tackle",
+      "splash"
+    ]
+  },
+  {
+    "id": "oblivion",
+    "name": "Oblivion",
+    "type": "NATURA",
+    "color": "#a06cff",
+    "biome": [
+      "volcano"
+    ],
+    "moves": [
+      "tackle",
+      "leafgust"
+    ],
+    "rare": true
+  }
+]

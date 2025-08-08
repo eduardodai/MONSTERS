@@ -1,0 +1,46 @@
+[
+  {
+    "id": "gym_forest",
+    "leader": "Liana",
+    "type": "NATURA",
+    "badge": "Emblema Hoja",
+    "team": [
+      "sproutle",
+      "bramblet",
+      "groveon"
+    ]
+  },
+  {
+    "id": "gym_shore",
+    "leader": "Brine",
+    "type": "AQUA",
+    "badge": "Emblema Marea",
+    "team": [
+      "seapup",
+      "reeflet",
+      "torrentail"
+    ]
+  },
+  {
+    "id": "gym_cave",
+    "leader": "Volt",
+    "type": "VOLTA",
+    "badge": "Emblema Rayo",
+    "team": [
+      "voltini",
+      "sparkip",
+      "thunderpaw"
+    ]
+  },
+  {
+    "id": "gym_volcano",
+    "leader": "Pyra",
+    "type": "ASCUA",
+    "badge": "Emblema Brasa",
+    "team": [
+      "blazkit",
+      "cinderpaw",
+      "embergon"
+    ]
+  }
+]

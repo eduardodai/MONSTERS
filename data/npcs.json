@@ -1,0 +1,51 @@
+[
+  {
+    "x": 5,
+    "y": 3,
+    "zone": "city",
+    "text": "Bienvenid@ a Ciudad Central. Presiona ◎ junto a mí para curar a tu equipo.",
+    "role": "healer"
+  },
+  {
+    "x": 9,
+    "y": 4,
+    "zone": "city",
+    "text": "Tengo cápsulas y pociones, ¿te interesa?",
+    "role": "shop"
+  },
+  {
+    "x": 2,
+    "y": 6,
+    "zone": "forest",
+    "text": "En el pasto alto aparecen criaturas raras al atardecer.",
+    "role": "tip"
+  },
+  {
+    "x": 10,
+    "y": 7,
+    "zone": "shore",
+    "text": "Dicen que Brine usa movimientos que bajan la precisión.",
+    "role": "tip"
+  },
+  {
+    "x": 4,
+    "y": 9,
+    "zone": "cave",
+    "text": "Las chispas hacen más daño a criaturas de agua.",
+    "role": "tip"
+  },
+  {
+    "x": 12,
+    "y": 3,
+    "zone": "volcano",
+    "text": "Pyra es dura. Lleva agua y pociones extras.",
+    "role": "tip"
+  },
+  {
+    "x": 7,
+    "y": 2,
+    "zone": "volcano",
+    "text": "La entrada a la cámara del Cristal vibra... algo despierta.",
+    "role": "tip"
+  }
+]
